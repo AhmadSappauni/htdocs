@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    width: 80%;
+    max-width: 1000px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Gaya sidebar */
+.sidebar {
+    width: 30%;
+    background-color: #34495e;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+.sidebar img.profile-picture {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.sidebar h2 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.sidebar h3 {
+    font-size: 18px;
+    color: #f1c40f;
+    margin-bottom: 15px;
+}
+
+.sidebar p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.sidebar ul li a:hover {
+    color: #f1c40f;
+}
+
+/* Gaya konten utama */
+.content {
+    width: 70%;
+    padding: 20px 30px;
+}
+
+.content section {
+    margin-bottom: 20px;
+}
+
+.content h2 {
+    font-size: 22px;
+    color: #34495e;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #f1c40f;
+    padding-bottom: 5px;
+}
+
+.content ul {
+    list-style: none;
+    padding-left: 15px;
+}
+
+.content ul li {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+/* Gaya bagian sosial media */
+.social-media {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-media a {
+    display: inline-block;
+}
+
+.social-media img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s;
+}
+
+.social-media img:hover {
+    transform: scale(1.1);
+}
+/* Responsif untuk tablet */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .content {
+        width: 100%;
+        padding: 20px;
+    }
+}
+
+/* Responsif untuk ponsel */
+@media (max-width: 480px) {
+    .sidebar img.profile-picture {
+        width: 120px;
+        height: 120px;
+    }
+
+    .sidebar h2 {
+        font-size: 20px;
+    }
+
+    .sidebar h3 {
+        font-size: 16px;
+    }
+
+    .sidebar p {
+        font-size: 13px;
+    }
+
+    .content h2 {
+        font-size: 18px;
+    }
+
+    .content ul li {
+        font-size: 14px;
+    }
+
+    .social-media img {
+        width: 25px;
+        height: 25px;
+    }
+}
+

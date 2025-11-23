@@ -1,0 +1,63 @@
+body {
+    padding: 20px;
+}
+#edit {
+    border: 1px solid;
+    padding-left: 7px;
+    padding-right: 7px;
+    margin-right: 7px;
+    border-radius: 8px;
+    background-color: #82ffba;
+}
+#tambah {
+    border: 1px solid;
+    padding-left: 7px;
+    padding-right: 7px;
+    border-radius: 8px;
+    background-color: rgb(180, 181, 255);
+}
+#hapus {
+    border: 1px solid;
+    padding-left: 7px;
+    padding-right: 7px;
+    border-radius: 8px;
+    background-color: #ff8a8a;
+}
+h1 {
+    text-align: center;
+}
+div {
+    background-color: rgb(180, 181, 255);
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: #ea1414;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    padding: 10px;
+    border: 1px solid #dddddd;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+table tbody tr:hover {
+    background-color: #f9f9f9;
+}
+
+
+#tambah-link a:hover {
+    background-color: #0056b3;
+}

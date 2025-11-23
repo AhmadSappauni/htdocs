@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Data</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body>    
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-5 border rounded mt-2">
+                <form action="" method="POST">
+                    <div class="mb-3">
+                        <label for="id_input" class="form-label">ID</label>
+                        <input type="text" class="form-control" id="id_input" name="idInput">
+                    </div>
+                    <div class="mb-3">
+                        <label for="nik_input" class="form-label">NIK</label>
+                        <input type="text" class="form-control" id="nik_input" name="nikInput">
+                    </div>
+                    <div class="mb-3">
+                        <label for="alamat_input" class="form-label">alamat</label>
+                        <input type="text" class="form-control" id="alamat_input" name="alamatInput">
+                    </div>
+                    <div class="mb-3">
+                        <label for="hobi_input" class="form-label">hobi</label>
+                        <input type="text" class="form-control" id="hobi_input" name="hobiInput">
+                    </div>
+                    <div class="row mx-2">
+                        <button type="submit" name="submit" class="btn btn-primary mb-3">Tambah Data</button>
+                    </div>
+            </form>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
+
+<?php
+
+include_once '../Config/Database.php';
+include_once '../Controllers/UserController.php';
+
+if (isset($_POST["submit"])){
+    $userController->createYour($_POST['nikInput'], $_POST['alamatInput'], $_POST['hobiInput'], $_POST['idInput']);
+    header('Location: ../Views/index.php?tabel=2');
+    exit;
+}

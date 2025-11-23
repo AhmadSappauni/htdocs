@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Alalak Selatan" },
+      "geometry": { "type": "Point", "coordinates": [114.5658, -3.2897] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Kuin Utara" },
+      "geometry": { "type": "Point", "coordinates": [114.5695, -3.3052] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Teluk Dalam" },
+      "geometry": { "type": "Point", "coordinates": [114.5934, -3.3278] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Sungai Andai" },
+      "geometry": { "type": "Point", "coordinates": [114.6009, -3.2785] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Kayu Tangi" },
+      "geometry": { "type": "Point", "coordinates": [114.6043, -3.2910] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Pemurus Dalam" },
+      "geometry": { "type": "Point", "coordinates": [114.6157, -3.3421] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Kertak Hanyar" },
+      "geometry": { "type": "Point", "coordinates": [114.6252, -3.3578] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Basirih" },
+      "geometry": { "type": "Point", "coordinates": [114.5633, -3.3325] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Kelayan Timur" },
+      "geometry": { "type": "Point", "coordinates": [114.6024, -3.3408] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nama": "Pangkalan LPG Benua Anyar" },
+      "geometry": { "type": "Point", "coordinates": [114.6037, -3.3236] }
+    }
+  ]
+}

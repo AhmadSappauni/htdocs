@@ -1,0 +1,162 @@
+/* Gaya untuk halaman */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: url('1image.png') no-repeat center center/cover;
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+    position: relative;
+}
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+nav a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background: #00796b;
+    color: white;
+}
+
+/* Progress Bar Container */
+#progress-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background-color: #f0f0f0;
+    z-index: 9999;
+}
+
+/* Progress Bar */
+#progress-bar {
+    width: 0;
+    height: 100%;
+    background-color: #00796b;
+    transition: width 0.2s ease-in-out;
+}
+
+#scroll-warning {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Styling untuk tombol lanjut kuis */
+#tombol-kuis {
+    text-align: center;
+    margin-top: 30px;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #00796b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:disabled {
+    background-color: #ccc;
+}
+
+/* Styling hasil skor */
+#result {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#deskripsi {
+    background-color: #e0f7fa;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+#start-button, #lanjut-quiz-btn, #submit-btn {
+    border-radius: 10px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+#start-button:hover, #lanjut-quiz-btn:hover, #submit-btn:hover {
+    background-color: #4CAF50; /* Mengubah warna latar belakang saat hover */
+    transform: scale(1.05); /* Membesarkan tombol sedikit */
+}
+
+/* Gaya untuk Tujuan Pembelajaran */
+#tujuan-pembelajaran {
+    background-color: #f9f9f9; /* Warna latar yang lembut */
+    border: 2px solid #2980b9; /* Bingkai dengan warna biru */
+    border-radius: 10px; /* Sudut membulat */
+    padding: 20px; /* Ruang dalam */
+    margin: 20px auto; /* Ruang luar */
+    max-width: 800px; /* Lebar maksimum */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Bayangan lembut */
+}
+
+#tujuan-pembelajaran h3 {
+    color: #2980b9; /* Warna biru untuk judul */
+    font-size: 1.8rem; /* Ukuran lebih besar */
+    text-align: center; /* Tengahkan teks judul */
+    margin-bottom: 15px; /* Spasi bawah */
+}
+
+#tujuan-pembelajaran h4 {
+    color: #2c3e50; /* Warna biru tua */
+    font-size: 1.2rem; /* Ukuran sedang */
+    margin-top: 15px; /* Spasi atas */
+    text-decoration: underline; /* Garis bawah */
+}
+
+#tujuan-pembelajaran p {
+    font-size: 1rem; /* Ukuran teks standar */
+    line-height: 1.6; /* Jarak antar baris */
+    color: #333; /* Warna teks abu-abu gelap */
+    text-align: justify; /* Rata kanan-kiri */
+    margin: 10px 0; /* Spasi atas-bawah */
+}
+
+#tujuan-pembelajaran ul {
+    padding-left: 40px; /* Jarak dari kiri */
+    margin: 10px 0; /* Spasi atas-bawah */
+}
+
+#tujuan-pembelajaran ul li {
+    font-size: 1rem; /* Ukuran teks daftar */
+    color: #444; /* Warna teks sedikit lebih cerah */
+    margin-bottom: 8px; /* Spasi antar item */
+}
+
+#tujuan-pembelajaran ul li::marker {
+    color: #2980b9; /* Warna biru untuk bullet */
+    font-weight: bold; /* Tebalkan bullet */
+}

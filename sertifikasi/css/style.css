@@ -1,0 +1,8 @@
+body {
+    background-color: #f8f9fa; /* Mengatur warna latar belakang */
+}
+
+.table{
+    background-color: #007bff; /* Mengubah warna latar thead */
+    color: white; /* Mengubah warna teks menjadi putih */
+}
